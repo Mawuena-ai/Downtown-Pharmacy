@@ -1,0 +1,273 @@
+Full Feature List for Ayoo Shoprite
+
+🔝 Top Navigation & Utilities
+
+Sell on Ayoo Shoprite (seller onboarding link)
+
+Search Bar (with placeholder for products, brands, categories)
+
+Account Section dropdown:
+
+Sign In / Sign Up
+
+My Account
+
+Orders
+
+Wishlist
+
+Help Center menu:
+
+Help Center
+
+Place an Order
+
+Pay for Your Order
+
+Track Your Order
+
+Cancel an Order
+
+Create a Return
+
+Live Chat support link
+
+Cart (icon with product count & quick view)
+
+🍪 Cookie Notification
+
+Banner: “This website uses cookies to enhance your shopping experience.”
+
+Link to Privacy & Cookie Notice
+
+Accept Cookies button
+
+🛒 Category Navigation (Mega Menu)
+
+Supermarket
+
+Phones & Tablets
+
+Health & Beauty
+
+Home & Office
+
+Appliances
+
+Electronics
+
+Computing
+
+Fashion
+
+Sporting Goods
+
+Baby Products
+
+Gaming
+
+More Categories dropdown
+
+🎯 Promotional Banners
+
+Rotating Hero Carousel with clickable images:
+
+Ayoo Shoprite Festival
+
+Early Bird Deals
+
+Television Promo
+
+Productivity Deals
+
+Falaa Discounts
+
+Featured Brand Stores (e.g., Asano Store)
+
+Flash Sales Countdown
+
+CTA links: Sell on Ayoo Shoprite, Track Your Order
+
+⏳ Flash Sales Section
+
+Countdown Timer (hours, minutes, seconds)
+
+Grid of products with:
+
+Product image
+
+Product name
+
+Old price, New price
+
+% Discount (e.g., “-35%”)
+
+Stock left indicator (progress bar or text)
+
+📦 Main Deal & Product Sections
+Each section includes a title, “See All” link, and product cards.
+
+Top Selling Items
+
+Deals You Don’t Want to Miss (Up to 50% off)
+
+Men’s Sneakers
+
+Computing Deals
+
+Televisions
+
+Hot Phone Deals
+
+Mobile Accessories
+
+Small Appliances
+
+Official Stores (brand-authorized shops like Icona, Westpool, etc.)
+
+Falaa Deals
+
+New Arrivals
+
+Women’s Fashion
+
+Save Big Now
+
+Men’s Fashion
+
+Beauty & Personal Care
+
+Groceries
+
+Clothing Accessories
+
+Style Up Your Home
+
+🛍️ Product Listing Features
+
+Product Image
+
+Product Title
+
+Price (with discount applied)
+
+Old Price (strikethrough)
+
+Discount Percentage Badge
+
+Warranty info (if applicable)
+
+Free gift / bundle info (if applicable)
+
+📝 Informational & Marketing Content
+
+Tagline: “The Best Online Shopping Site in Ghana” (rebranded to Ayoo Shoprite)
+
+Explainer text describing:
+
+Wide product range (phones, laptops, TV, appliances, fashion, groceries, etc.)
+
+Value-driven offers and trustworthiness
+
+Safe shopping & delivery guarantees
+
+❓ FAQs & Customer Guidance
+Accordion / expandable section answering:
+
+How do I place an order?
+
+How do I pay for my order?
+
+How long does delivery take?
+
+How do I return a product?
+
+When will I get my refund?
+
+Privacy & data protection info
+
+📧 Newsletter Subscription
+
+Input field: “Enter your email…”
+
+Checkbox: Accept Privacy & Cookie Policy
+
+Button: Subscribe
+
+Confirmation popup/message
+
+📌 Footer Navigation
+
+Need Help?
+
+Help Center
+
+Contact Us
+
+Useful Links
+
+Service Centers
+
+How to Buy on Ayoo Shoprite
+
+Delivery Timelines & Fees
+
+Return Policy & Process
+
+Corporate & Bulk Purchases
+
+Report a Product
+
+Dispute Resolution
+
+Returns & Refund Terms
+
+About Ayoo Shoprite
+
+About Us
+
+Careers
+
+Terms & Conditions
+
+Payment Information Guidelines
+
+Black Friday & Anniversary Sales
+
+Store Credit Terms & Conditions
+
+Privacy Notice
+
+Cookie Notice
+
+Shipping Information
+
+Make Money with Ayoo Shoprite
+
+Sell on Ayoo Shoprite
+
+Vendor Hub
+
+Service Charges & Commissions
+
+Become a Sales Consultant
+
+International Sites (if expanded model adopted)
+
+Links to other country platforms
+
+Payment Methods
+
+Logos for Visa, Mastercard, Mobile Money, PayPal, etc.
+
+🎨 Visual & UX Details
+
+Clean, card-style product layout with spacing
+
+Consistent iconography across sections
+
+Status Pill / Badge (e.g., “Open”, “New”, “-50%”)
+
+Grid-based responsive design for desktop, tablet, and mobile
+
+Sticky navigation for top menu and cart
